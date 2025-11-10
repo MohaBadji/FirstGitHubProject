@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurant gastronomique - Découvrez notre cuisine raffinée et notre ambiance chaleureuse">
+    <title>Le Gourmet - Restaurant Gastronomique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Le Gourmet</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#apropos" class="nav-link">À Propos</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li><a href="#reservation" class="nav-link">Réservation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Bienvenue au</h2>
+            <h1 class="hero-title">Le Gourmet</h1>
+            <p class="hero-description">Une expérience culinaire inoubliable</p>
+            <a href="#reservation" class="btn btn-primary">Réserver une table</a>
+        </div>
+    </section>
+
+    <!-- À Propos Section -->
+    <section class="about" id="apropos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">À Propos de Nous</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Notre Histoire</h3>
+                    <p>Depuis 1995, Le Gourmet propose une cuisine raffinée qui célèbre les saveurs authentiques et les produits locaux de saison. Notre chef étoilé et son équipe passionnée créent des plats qui éveillent les sens et racontent une histoire.</p>
+                    <p>Dans un cadre élégant et chaleureux, nous vous invitons à vivre une expérience gastronomique unique où chaque détail compte, de la sélection des ingrédients à la présentation des assiettes.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">🌟</div>
+                            <h4>Chef Étoilé</h4>
+                            <p>Cuisine d'excellence</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🥬</div>
+                            <h4>Produits Frais</h4>
+                            <p>Locaux et de saison</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🍷</div>
+                            <h4>Cave Sélectionnée</h4>
+                            <p>Vins d'exception</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>🍽️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Découvrez nos créations culinaires</p>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="menu-btn active" data-category="entrees">Entrées</button>
+                <button class="menu-btn" data-category="plats">Plats</button>
+                <button class="menu-btn" data-category="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-items">
+                <!-- Entrées -->
+                <div class="menu-category active" id="entrees">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Foie Gras Maison</h3>
+                            <span class="price">18€</span>
+                        </div>
+                        <p>Foie gras de canard mi-cuit, chutney de figues et pain brioché toasté</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Carpaccio de Saint-Jacques</h3>
+                            <span class="price">22€</span>
+                        </div>
+                        <p>Saint-Jacques fraîches, agrumes, huile d'olive vierge et fleur de sel</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Velouté de Homard</h3>
+                            <span class="price">16€</span>
+                        </div>
+                        <p>Velouté crémeux au homard breton, crème fouettée et estragon</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade de Chèvre Chaud</h3>
+                            <span class="price">14€</span>
+                        </div>
+                        <p>Mesclun, chèvre fermier rôti, noix caramélisées et miel de lavande</p>
+                    </div>
+                </div>
+
+                <!-- Plats -->
+                <div class="menu-category" id="plats">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Filet de Bœuf Rossini</h3>
+                            <span class="price">38€</span>
+                        </div>
+                        <p>Filet de bœuf, foie gras poêlé, sauce aux truffes et légumes de saison</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Loup de Mer Grillé</h3>
+                            <span class="price">32€</span>
+                        </div>
+                        <p>Loup entier grillé, fenouil confit, tomates cerises et beurre blanc</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Magret de Canard</h3>
+                            <span class="price">28€</span>
+                        </div>
+                        <p>Magret rôti, purée de patate douce, sauce aux fruits rouges</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Risotto aux Cèpes</h3>
+                            <span class="price">24€</span>
+                        </div>
+                        <p>Risotto crémeux, cèpes frais, parmesan et huile de truffe</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-category" id="desserts">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Tarte Tatin</h3>
+                            <span class="price">12€</span>
+                        </div>
+                        <p>Tarte aux pommes caramélisées, glace vanille bourbon</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Fondant au Chocolat</h3>
+                            <span class="price">11€</span>
+                        </div>
+                        <p>Cœur coulant au chocolat Valrhona, crème anglaise</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Crème Brûlée</h3>
+                            <span class="price">10€</span>
+                        </div>
+                        <p>Crème brûlée à la vanille de Madagascar, sablés bretons</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Profiteroles</h3>
+                            <span class="price">11€</span>
+                        </div>
+                        <p>Choux garnis de glace vanille, sauce chocolat chaud</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section class="gallery" id="galerie">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galerie</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Découvrez notre univers en images</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">🍽️</div>
+                    <div class="gallery-overlay">
+                        <p>Nos Plats</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">🥘</div>
+                    <div class="gallery-overlay">
+                        <p>Cuisine Raffinée</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">🍷</div>
+                    <div class="gallery-overlay">
+                        <p>Cave à Vins</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">🏛️</div>
+                    <div class="gallery-overlay">
+                        <p>Notre Salle</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">👨‍🍳</div>
+                    <div class="gallery-overlay">
+                        <p>Notre Chef</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">🎂</div>
+                    <div class="gallery-overlay">
+                        <p>Desserts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Réservation</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Réservez votre table en ligne</p>
+            </div>
+            <div class="reservation-content">
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Téléphone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Nombre de personnes *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Sélectionner</option>
+                                <option value="1">1 personne</option>
+                                <option value="2">2 personnes</option>
+                                <option value="3">3 personnes</option>
+                                <option value="4">4 personnes</option>
+                                <option value="5">5 personnes</option>
+                                <option value="6">6 personnes</option>
+                                <option value="7+">7+ personnes</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Heure *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Sélectionner</option>
+                                <option value="12:00">12:00</option>
+                                <option value="12:30">12:30</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:30">13:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:00">20:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="21:00">21:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message (optionnel)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Allergies, demandes spéciales..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Confirmer la réservation</button>
+                </form>
+                <div class="reservation-info">
+                    <div class="info-card">
+                        <h3>📞 Téléphone</h3>
+                        <p>+33 1 23 45 67 89</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>⏰ Horaires</h3>
+                        <p><strong>Déjeuner:</strong> 12h00 - 14h30</p>
+                        <p><strong>Dîner:</strong> 19h00 - 22h30</p>
+                        <p><strong>Fermé:</strong> Dimanche & Lundi</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>ℹ️ Informations</h3>
+                        <p>Réservation recommandée</p>
+                        <p>Tenue correcte exigée</p>
+                        <p>Parking disponible</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>123 Avenue des Champs-Élysées<br>75008 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@legourmet.fr</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <div class="map-icon">🗺️</div>
+                    <p>Carte Google Maps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Le Gourmet</h3>
+                    <p>Une expérience culinaire inoubliable depuis 1995</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#reservation">Réservation</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Le Gourmet. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
